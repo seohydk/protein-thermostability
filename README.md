@@ -9,9 +9,9 @@ All four rows share one test set (~330 proteins from a subsample of 3000 protein
 | Model | MAE (°C) | R² | alpha |
 | --- | --- | --- | --- |
 | Mean Prediction (floor) | 7.6993 | -0.000 | - |
-| Composition + ridge | 7.3426 | 0.2462 | 100 |
-| ESM-2 35M + ridge | 5.4718 | 0.5945 | 1000 |
-| ESM-2 650M + ridge | 4.5414 | 0.7116 | 1000 |
+| Composition + ridge | 7.3426 | 0.2462 | 100.0 |
+| ESM-2 35M + ridge | 5.4718 | 0.5945 | 1000.0 |
+| ESM-2 650M + ridge | 4.5414 | 0.7116 | 1000.0 |
 
 Composition improves on guessing the average by 0.36 °C. ESM-2 650M embeddings improve on it by 2.23 °C, roughly six times as much, and explains 71% of the variance compared to composition's 25%.
 
