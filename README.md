@@ -1,6 +1,6 @@
 # ESM-2 embeddings predict protein thermostability nearly three times better than amino acid composition
 
-Predicting measured melting temperature from protein sequence, comparing ESM-2 embeddings against an amino acid composition baseline on FLIP's meltome benchmark,
+Predicting measured melting temperature from protein sequence, comparing ESM-2 embeddings against an amino acid composition baseline on FLIP's meltome benchmark.
 
 ## Results
 
