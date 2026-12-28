@@ -82,7 +82,7 @@ Two models were used:
 | --- | --- |
 | `Baseline.ipynb` | Composition features, variant comparison on validation, final test score, floor |
 | `` | ESM-2 35M embeddings and ridge comparison |
-| `` | ESM-2 650M embeddings and ridge comparison |
+| `650M.ipynb` | ESM-2 650M embeddings and ridge comparison |
 
 ## Citation
 
