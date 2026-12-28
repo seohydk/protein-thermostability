@@ -15,7 +15,7 @@ All four rows share one test set (~330 proteins from a subsample of 3000 protein
 
 Composition improves on guessing the average by 0.36 °C. ESM-2 650M embeddings improve on it by 2.23 °C, roughly six times as much, and explains 71% of the variance compared to composition's 25%.
 
-On the full dataset (27951 sequences), the composition baseline gives an MAE of 7.5553 and an R² value of 0.2988 against a floor of 8.135. MAE is not comparable across the two dataset sizes because the test proteins differ. 
+On the full dataset (27951 sequences), the composition baseline gives an MAE of 7.5553 and an R² value of 0.2988 against a floor of 8.1365. MAE is not comparable across the two dataset sizes because the test proteins differ. 
 
 ## The Question
 
